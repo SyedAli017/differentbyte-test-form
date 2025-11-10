@@ -1,0 +1,31 @@
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+
+  .form-title {
+    font-size: 32px;
+    font-weight: 500;
+  }
+
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 500px;
+
+    .input {
+      height: 32px;
+    }
+
+    .submit-button {
+      width: fit-content;
+      border: none;
+      margin-left: auto;
+      padding: 14px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  }
+}
